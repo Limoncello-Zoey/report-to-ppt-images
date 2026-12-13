@@ -1,0 +1,11 @@
+{
+  "name": "report-to-ppt-images-runtime",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "jszip": "3.10.1",
+    "playwright": "1.64.1",
+    "pptxgenjs": "4.0.1"
+  }
+}

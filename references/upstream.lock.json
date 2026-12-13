@@ -1,0 +1,27 @@
+{
+  "checked": "2026-10-26",
+  "dependencies": {
+    "zarazhangrui/frontend-slides": {
+      "commit": "9906a34d640d2111f724544cbc50f7f130569ae1",
+      "license": "MIT",
+      "role": "HTML visual stage and style presets"
+    },
+    "gitbrent/PptxGenJS": {
+      "commit": "3c9ec1b687c174544166f6a34b5e87ebf69fa469",
+      "license": "MIT",
+      "role": "raster PPTX packaging"
+    },
+    "microsoft/playwright": {
+      "package": "playwright",
+      "version": "1.64.1",
+      "license": "Apache-2.0",
+      "role": "headless browser rendering"
+    },
+    "PPTWork methodology": {
+      "repository": "JunfengRan/PPTWork",
+      "commit": "repository snapshot checked 2026-10-26",
+      "license": "MIT",
+      "role": "material digest, story planning, visual QC concepts"
+    }
+  }
+}

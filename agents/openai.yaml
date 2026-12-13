@@ -1,0 +1,4 @@
+interface:
+  display_name: "报告转图片版 PPT"
+  short_description: "报告转图片版 PPT 与配套讲稿，支持整体方案、逐页控制及一键直出"
+  default_prompt: "使用 $report-to-ppt-images 将我的报告制作成图片版 PPT 和配套讲稿草稿，先集中讨论一次整体方案，确认后直接出成稿。"
